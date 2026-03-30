@@ -1,0 +1,11 @@
+*.swp
+*.swo
+.DS_Store
+__pycache__/
+.vscode/
+.idea/
+.mypy_cache/
+.pytest_cache/
+temp/
+*.log
+.env
